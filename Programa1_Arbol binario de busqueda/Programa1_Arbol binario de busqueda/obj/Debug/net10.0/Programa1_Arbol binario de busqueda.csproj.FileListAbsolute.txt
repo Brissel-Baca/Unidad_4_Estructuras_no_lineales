@@ -1,0 +1,16 @@
+C:\Users\Bennys\OneDrive\Documentos\Unidad 4\Programa1_Arbol binario de busqueda\Programa1_Arbol binario de busqueda\bin\Debug\net10.0\Programa1_Arbol binario de busqueda.exe
+C:\Users\Bennys\OneDrive\Documentos\Unidad 4\Programa1_Arbol binario de busqueda\Programa1_Arbol binario de busqueda\bin\Debug\net10.0\Programa1_Arbol binario de busqueda.deps.json
+C:\Users\Bennys\OneDrive\Documentos\Unidad 4\Programa1_Arbol binario de busqueda\Programa1_Arbol binario de busqueda\bin\Debug\net10.0\Programa1_Arbol binario de busqueda.runtimeconfig.json
+C:\Users\Bennys\OneDrive\Documentos\Unidad 4\Programa1_Arbol binario de busqueda\Programa1_Arbol binario de busqueda\bin\Debug\net10.0\Programa1_Arbol binario de busqueda.runtimeconfig.dev.json
+C:\Users\Bennys\OneDrive\Documentos\Unidad 4\Programa1_Arbol binario de busqueda\Programa1_Arbol binario de busqueda\bin\Debug\net10.0\Programa1_Arbol binario de busqueda.dll
+C:\Users\Bennys\OneDrive\Documentos\Unidad 4\Programa1_Arbol binario de busqueda\Programa1_Arbol binario de busqueda\bin\Debug\net10.0\Programa1_Arbol binario de busqueda.pdb
+C:\Users\Bennys\OneDrive\Documentos\Unidad 4\Programa1_Arbol binario de busqueda\Programa1_Arbol binario de busqueda\obj\Debug\net10.0\Programa1_Arbol binario de busqueda.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Bennys\OneDrive\Documentos\Unidad 4\Programa1_Arbol binario de busqueda\Programa1_Arbol binario de busqueda\obj\Debug\net10.0\Programa1_Arbol binario de busqueda.AssemblyInfoInputs.cache
+C:\Users\Bennys\OneDrive\Documentos\Unidad 4\Programa1_Arbol binario de busqueda\Programa1_Arbol binario de busqueda\obj\Debug\net10.0\Programa1_Arbol binario de busqueda.AssemblyInfo.cs
+C:\Users\Bennys\OneDrive\Documentos\Unidad 4\Programa1_Arbol binario de busqueda\Programa1_Arbol binario de busqueda\obj\Debug\net10.0\Programa1_Arbol binario de busqueda.csproj.CoreCompileInputs.cache
+C:\Users\Bennys\OneDrive\Documentos\Unidad 4\Programa1_Arbol binario de busqueda\Programa1_Arbol binario de busqueda\obj\Debug\net10.0\Programa1_Arbol binario de busqueda.dll
+C:\Users\Bennys\OneDrive\Documentos\Unidad 4\Programa1_Arbol binario de busqueda\Programa1_Arbol binario de busqueda\obj\Debug\net10.0\refint\Programa1_Arbol binario de busqueda.dll
+C:\Users\Bennys\OneDrive\Documentos\Unidad 4\Programa1_Arbol binario de busqueda\Programa1_Arbol binario de busqueda\obj\Debug\net10.0\Programa1_Arbol binario de busqueda.pdb
+C:\Users\Bennys\OneDrive\Documentos\Unidad 4\Programa1_Arbol binario de busqueda\Programa1_Arbol binario de busqueda\obj\Debug\net10.0\Programa1_Arbol binario de busqueda.genruntimeconfig.cache
+C:\Users\Bennys\OneDrive\Documentos\Unidad 4\Programa1_Arbol binario de busqueda\Programa1_Arbol binario de busqueda\obj\Debug\net10.0\ref\Programa1_Arbol binario de busqueda.dll
+C:\Users\Bennys\OneDrive\Documentos\Unidad 4\Programa1_Arbol binario de busqueda\Programa1_Arbol binario de busqueda\obj\Debug\net10.0\Programa.A6D84784.Up2Date
